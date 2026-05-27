@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeetCode Tracker - Questions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body data-page="questions">
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container">
+      <a href="/" class="nav-brand">
+        LeetCode Tracker<span class="accent-dot"></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/" data-page="home">Home</a></li>
+        <li><a href="/questions.html" data-page="questions" class="active">Questions</a></li>
+        <li><a href="/progress.html" data-page="progress">Progress</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+    <div class="nav-mobile">
+      <a href="/" data-page="home">Home</a>
+      <a href="/questions.html" data-page="questions">Questions</a>
+      <a href="/progress.html" data-page="progress">Progress</a>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section style="padding-top:100px;padding-bottom:32px;">
+    <div class="container">
+      <div class="reveal">
+        <h1 style="font-size:2.5rem;margin-bottom:8px;">Problem Set</h1>
+        <p class="text-secondary" style="margin-bottom:20px;">Track your solved problems. Click the checkbox to mark complete.</p>
+        <div class="progress-bar" style="max-width:600px;">
+          <div class="progress-fill" id="overallFill" style="width:0%"></div>
+        </div>
+        <p style="font-size:0.875rem;color:var(--text-secondary);margin-top:8px;" id="overallText">0 / 150 solved (0%)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Filters -->
+  <div class="sticky-filters">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;">
+        <div class="search-bar" style="flex:1;min-width:260px;">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="searchInput" placeholder="Search by problem name or ID..." autocomplete="off" />
+        </div>
+        <div class="filter-pills" id="statusFilters">
+          <button class="pill active" data-status="all">All</button>
+          <button class="pill" data-status="solved">Solved</button>
+          <button class="pill" data-status="unsolved">Unsolved</button>
+        </div>
+        <div class="filter-pills" id="diffFilters">
+          <button class="pill active" data-diff="all">Any</button>
+          <button class="pill" data-diff="Easy">Easy</button>
+          <button class="pill" data-diff="Medium">Medium</button>
+          <button class="pill" data-diff="Hard">Hard</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Problem List -->
+  <section style="padding:24px 0 80px;">
+    <div class="container">
+      <div style="display:flex;gap:24px;" class="questions-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="sidebar-inner glass-card" style="padding:20px;">
+            <h3 style="font-size:0.875rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-secondary);margin-bottom:16px;">Sections</h3>
+            <div id="sectionNav"></div>
+          </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 min-w-0" id="content">
+          <!-- Accordions rendered by JS -->
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- Export/Import -->
+  <section style="padding:32px 0;border-top:1px solid var(--border);">
+    <div class="container">
+      <div style="display:flex;gap:12px;flex-wrap:wrap;" class="reveal">
+        <button class="btn btn-secondary btn-sm" id="exportBtn">Export Progress</button>
+        <button class="btn btn-secondary btn-sm" id="importBtn">Import Progress</button>
+        <button class="btn btn-sm" id="resetBtn" style="border:1px solid rgba(239,68,68,0.3);background:rgba(239,68,68,0.08);color:var(--hard);">Reset</button>
+        <input type="file" id="importInput" accept="application/json" style="display:none;" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>LeetCode Tracker — Built for focused practice</p>
+    </div>
+  </footer>
+
+  <script src="/js/shared.js"></script>
+  <script>
+    // ==========================================
+    // Problem Data (loaded from patterns.json)
+    // ==========================================
+    const PROBLEM_DATA = { sections: [] };
+
+    // Load and transform patterns.json into the shape the UI expects.
+    async function loadProblemData() {
+      try {
+        const res = await fetch('/patterns.json');
+        if (!res.ok) throw new Error('Fetch failed: ' + res.status);
+        const data = await res.json();
+        const items = data.items || [];
+
+        const sectionsMap = new Map();
+
+        items.forEach(it => {
+          const sectionName = it.section || 'Misc';
+          const patternNumber = it.pattern_number || 0;
+          const patternName = it.pattern || 'Pattern';
+          const tag = it.tag || '';
+
+          // Parse tag like "11. Container With Most Water"
+          let id = '';
+          let problemName = tag;
+          const m = String(tag).match(/^\s*(\d+)\.\s*(.+)$/);
+          if (m) { id = m[1]; problemName = m[2].trim(); }
+
+          if (!sectionsMap.has(sectionName)) {
+            sectionsMap.set(sectionName, { name: sectionName, slug: slugify(sectionName), patterns: new Map() });
+          }
+          const sec = sectionsMap.get(sectionName);
+          const pkey = patternNumber + '::' + patternName;
+          if (!sec.patterns.has(pkey)) {
+            sec.patterns.set(pkey, { number: patternNumber, name: patternName, problems: [] });
+          }
+          const pat = sec.patterns.get(pkey);
+          if (id) pat.problems.push({ id: String(id), name: problemName, difficulty: 'Medium' });
+        });
+
+        PROBLEM_DATA.sections = Array.from(sectionsMap.values()).map(s => ({
+          name: s.name,
+          slug: s.slug,
+          patterns: Array.from(s.patterns.values())
+        }));
+      } catch (err) {
+        console.error('Failed to load patterns.json', err);
+      }
+    }
+
+    // ==========================================
+    // State
+    // ==========================================
+    let filters = {
+      q: '',
+      status: 'all',
+      difficulty: 'all',
+      section: null
+    };
+
+    // ==========================================
+    // Render Functions
+    // ==========================================
+
+    function getBadgeClass(diff) {
+      if (diff === 'Easy') return 'badge-easy';
+      if (diff === 'Medium') return 'badge-medium';
+      if (diff === 'Hard') return 'badge-hard';
+      return '';
+    }
+
+    function escapeHtml(s) {
+      return String(s)
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;')
+        .replaceAll("'", '&#39;');
+    }
+
+    function slugify(name) {
+      return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    }
+
+    function matchesFilter(problem) {
+      const q = filters.q.trim().toLowerCase();
+      if (q) {
+        const hay = `${problem.id} ${problem.name}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      const solved = isSolved(problem.id);
+      if (filters.status === 'solved' && !solved) return false;
+      if (filters.status === 'unsolved' && solved) return false;
+      if (filters.difficulty !== 'all' && problem.difficulty !== filters.difficulty) return false;
+      return true;
+    }
+
+    function computeSectionStats(section) {
+      let total = 0, solved = 0;
+      section.patterns.forEach(p => {
+        p.problems.forEach(prob => {
+          total++;
+          if (isSolved(prob.id)) solved++;
+        });
+      });
+      return { total, solved, percent: total === 0 ? 0 : Math.round((solved / total) * 100) };
+    }
+
+    function computeOverall() {
+      let total = 0, solved = 0;
+      PROBLEM_DATA.sections.forEach(s => {
+        const st = computeSectionStats(s);
+        total += st.total;
+        solved += st.solved;
+      });
+      return { total, solved, percent: total === 0 ? 0 : Math.round((solved / total) * 100) };
+    }
+
+    function renderNav() {
+      const nav = document.getElementById('sectionNav');
+      if (!nav) return;
+
+      const overall = computeOverall();
+      let html = '';
+
+      // All Sections link
+      const allActive = filters.section === null ? 'active' : '';
+      html += `<a href="#" data-section="" class="${allActive}" style="display:flex;justify-content:space-between;padding:10px 14px;border-radius:10px;color:#94A3B8;font-size:0.875rem;text-decoration:none;transition:all 0.2s;" onmouseover="this.style.background='rgba(245,158,11,0.06)';this.style.color='#F8FAFC'" onmouseout="if(!this.classList.contains('active')){this.style.background='transparent';this.style.color='#94A3B8'}">
+        <span>All Sections</span>
+        <span style="font-family:var(--font-mono);color:#F59E0B;">${overall.percent}%</span>
+      </a>`;
+
+      PROBLEM_DATA.sections.forEach(section => {
+        const stats = computeSectionStats(section);
+        const active = filters.section === section.slug ? 'active' : '';
+        const activeStyle = active ? 'background:rgba(245,158,11,0.1);color:#F59E0B;' : '';
+        html += `<a href="#${section.slug}" data-section="${section.slug}" class="${active}" style="display:flex;justify-content:space-between;padding:10px 14px;border-radius:10px;color:#94A3B8;font-size:0.875rem;text-decoration:none;transition:all 0.2s;${activeStyle}" onmouseover="this.style.background='rgba(245,158,11,0.06)';this.style.color='#F8FAFC'" onmouseout="if(!this.classList.contains('active')){this.style.background='transparent';this.style.color='#94A3B8'}">
+          <span>${escapeHtml(section.name)}</span>
+          <span style="font-family:var(--font-mono);color:#F59E0B;">${stats.percent}%</span>
+        </a>`;
+      });
+
+      nav.innerHTML = html;
+
+      // Bind clicks
+      nav.querySelectorAll('a[data-section]').forEach(a => {
+        a.addEventListener('click', (e) => {
+          e.preventDefault();
+          const sec = a.dataset.section || '';
+          filters.section = sec === '' ? null : sec;
+          renderAll();
+        });
+      });
+    }
+
+    function renderOverall() {
+      const overall = computeOverall();
+      const fill = document.getElementById('overallFill');
+      const text = document.getElementById('overallText');
+      if (fill) fill.style.width = overall.percent + '%';
+      if (text) text.textContent = `${overall.solved} / ${overall.total} solved (${overall.percent}%)`;
+    }
+
+    function renderProblem(problem) {
+      const solved = isSolved(problem.id);
+      return `
+        <div class="question-row ${solved ? 'solved' : ''}" data-id="${escapeHtml(problem.id)}">
+          <button type="button" class="q-checkbox ${solved ? 'checked' : ''}" data-action="toggle" data-id="${escapeHtml(problem.id)}">${solved ? '&#10003;' : ''}</button>
+          <a href="https://leetcode.com/problems/${slugify(problem.name)}/" target="_blank" rel="noreferrer" class="q-name">${escapeHtml(problem.name)}</a>
+          <span class="badge ${getBadgeClass(problem.difficulty)}">${escapeHtml(problem.difficulty)}</span>
+          <span class="q-id">#${escapeHtml(problem.id)}</span>
+        </div>
+      `;
+    }
+
+    function renderPattern(pattern) {
+      const visible = pattern.problems.filter(matchesFilter);
+      if (visible.length === 0) return '';
+
+      return `
+        <div class="sub-pattern-header">Pattern ${pattern.number}: ${escapeHtml(pattern.name)}</div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          ${visible.map(renderProblem).join('')}
+        </div>
+      `;
+    }
+
+    function renderSection(section) {
+      const stats = computeSectionStats(section);
+      const patternsHtml = section.patterns.map(renderPattern).filter(Boolean).join('');
+      if (!patternsHtml) return '';
+
+      return `
+        <div class="accordion reveal" id="${escapeHtml(section.slug)}">
+          <div class="accordion-header" onclick="this.parentElement.classList.toggle('open')">
+            <div>
+              <h3>${escapeHtml(section.name)}</h3>
+              <span class="meta">${stats.solved}/${stats.total} solved</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="font-family:var(--font-mono);font-size:0.875rem;color:#F59E0B;">${stats.percent}%</span>
+              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              ${patternsHtml}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAll() {
+      renderOverall();
+      renderNav();
+      // preserve open accordion slugs so UI doesn't collapse when re-rendering
+      const openSlugs = Array.from(document.querySelectorAll('.accordion.open')).map(el => el.id).filter(Boolean);
+
+      const content = document.getElementById('content');
+      const sections = filters.section
+        ? PROBLEM_DATA.sections.filter(s => s.slug === filters.section)
+        : PROBLEM_DATA.sections;
+
+      const html = sections.map(renderSection).filter(Boolean).join('');
+      content.innerHTML = html || `<div class="glass-card" style="text-align:center;padding:48px;color:var(--text-muted);">No problems match your filters.</div>`;
+
+      // restore previously-open accordions
+      openSlugs.forEach(slug => {
+        const el = document.getElementById(slug);
+        if (el) el.classList.add('open');
+      });
+
+      // Bind checkboxes — update UI/state in-place to avoid collapsing accordions
+      content.querySelectorAll('[data-action="toggle"]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const id = btn.dataset.id;
+          const nowSolved = toggleSolved(id); // returns true if now solved
+
+          // Update the single question row UI
+          const row = btn.closest('.question-row');
+          if (nowSolved) {
+            btn.classList.add('checked');
+            btn.innerHTML = '\u2713';
+            row?.classList.add('solved');
+          } else {
+            btn.classList.remove('checked');
+            btn.innerHTML = '';
+            row?.classList.remove('solved');
+          }
+
+          // Update section meta and nav stats without re-rendering all accordions
+          const acc = btn.closest('.accordion');
+          if (acc && acc.id) {
+            const sec = PROBLEM_DATA.sections.find(s => s.slug === acc.id);
+            if (sec) {
+              const st = computeSectionStats(sec);
+              const metaEl = acc.querySelector('.meta');
+              if (metaEl) metaEl.textContent = `${st.solved}/${st.total} solved`;
+            }
+          }
+
+          // Update overall progress and section nav
+          renderOverall();
+          renderNav();
+        });
+      });
+
+      // Re-init scroll reveal
+      initScrollReveal();
+    }
+
+    // ==========================================
+    // Filter UI Bindings
+    // ==========================================
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Search
+      const searchInput = document.getElementById('searchInput');
+      if (searchInput) {
+        searchInput.addEventListener('input', () => {
+          filters.q = searchInput.value;
+          renderAll();
+        });
+      }
+
+      // Status filters
+      document.querySelectorAll('#statusFilters .pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#statusFilters .pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          filters.status = btn.dataset.status;
+          renderAll();
+        });
+      });
+
+      // Difficulty filters
+      document.querySelectorAll('#diffFilters .pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#diffFilters .pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          filters.difficulty = btn.dataset.diff;
+          renderAll();
+        });
+      });
+
+      // Export/Import/Reset
+      document.getElementById('exportBtn')?.addEventListener('click', exportProgress);
+      document.getElementById('importBtn')?.addEventListener('click', () => {
+        document.getElementById('importInput').click();
+      });
+      document.getElementById('importInput')?.addEventListener('change', (e) => {
+        const file = e.target.files?.[0];
+        if (file) {
+          importProgress(file).then(() => renderAll());
+        }
+      });
+      document.getElementById('resetBtn')?.addEventListener('click', () => {
+        if (resetProgress()) renderAll();
+      });
+
+      // Initial render (wait for patterns.json to load)
+      loadProblemData().then(renderAll);
+    });
+  </script>
+</body>
+</html>

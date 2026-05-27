@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeetCode Tracker - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body data-page="home">
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container">
+      <a href="/" class="nav-brand">
+        LeetCode Tracker<span class="accent-dot"></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/" data-page="home" class="active">Home</a></li>
+        <li><a href="/questions.html" data-page="questions">Questions</a></li>
+        <li><a href="/progress.html" data-page="progress">Progress</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+    <div class="nav-mobile">
+      <a href="/" data-page="home">Home</a>
+      <a href="/questions.html" data-page="questions">Questions</a>
+      <a href="/progress.html" data-page="progress">Progress</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="/hero-pattern.jpg" alt="" />
+    </div>
+    <canvas id="heroParticles" class="hero-particles"></canvas>
+    <div class="hero-content">
+      <span class="pre-heading animate-fade-in-up">TRACK. SOLVE. MASTER.</span>
+      <h1 class="animate-fade-in-up stagger-1">Your LeetCode Journey, Visualized</h1>
+      <p class="animate-fade-in-up stagger-2">Track your progress across 14 algorithmic patterns. Stay motivated, stay consistent, and crack the coding interview.</p>
+      <div class="hero-buttons animate-fade-in-up stagger-3">
+        <a href="/questions.html" class="btn btn-primary">Start Practicing</a>
+        <a href="/progress.html" class="btn btn-secondary">View Progress</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Overview -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="grid-4">
+        <div class="glass-card reveal">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            <span style="font-size:0.75rem;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.05em;">Total Problems</span>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:2.5rem;font-weight:700;color:var(--text-primary);" data-counter="150">0</div>
+          <div style="font-size:0.75rem;color:var(--accent);margin-top:4px;">Across 14 patterns</div>
+        </div>
+
+        <div class="glass-card reveal reveal-delay-1">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span style="font-size:0.75rem;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.05em;">Solved</span>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:2.5rem;font-weight:700;color:var(--text-primary);" data-counter="42" id="statSolved">0</div>
+          <div style="font-size:0.75rem;color:var(--accent);margin-top:4px;">28% completion</div>
+        </div>
+
+        <div class="glass-card reveal reveal-delay-2">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+            <span style="font-size:0.75rem;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.05em;">Current Streak</span>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:2.5rem;font-weight:700;color:var(--text-primary);" data-counter="7">0</div>
+          <div style="font-size:0.75rem;color:var(--accent);margin-top:4px;">days in a row</div>
+        </div>
+
+        <div class="glass-card reveal reveal-delay-3">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            <span style="font-size:0.75rem;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.05em;">This Week</span>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:2.5rem;font-weight:700;color:var(--text-primary);" data-counter="12">0</div>
+          <div style="font-size:0.75rem;color:var(--accent);margin-top:4px;">+3 from last week</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pattern Preview -->
+  <section class="section-padding" style="padding-top:0;">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Explore Patterns</h2>
+        <p class="text-secondary">Click any pattern to jump to questions</p>
+      </div>
+      <div class="grid-2" id="patternPreview">
+        <div class="glass-card">Loading patterns…</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Motivational Quote -->
+  <section class="quote-section">
+    <div class="container">
+      <div class="reveal animate-scale-in">
+        <p class="quote-text">"The only way to learn a new programming language is by writing programs in it."</p>
+        <p class="quote-author">— Dennis Ritchie</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>LeetCode Tracker — Built for focused practice</p>
+    </div>
+  </footer>
+
+  <script src="/js/shared.js"></script>
+  <script>
+    // Initialize hero particles
+    initParticles('heroParticles');
+
+    // Update stats from localStorage on load
+    document.addEventListener('DOMContentLoaded', () => {
+      const solved = getSolved();
+      const solvedEl = document.getElementById('statSolved');
+      if (solvedEl && solved.length > 0) {
+        solvedEl.dataset.counter = solved.length;
+        // Re-init counter for this element
+        const target = parseInt(solvedEl.dataset.counter, 10);
+        const duration = 1500;
+        const start = performance.now();
+        function update(now) {
+          const elapsed = now - start;
+          const progress = Math.min(elapsed / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 4);
+          solvedEl.textContent = Math.round(eased * target);
+          if (progress < 1) requestAnimationFrame(update);
+        }
+        requestAnimationFrame(update);
+      }
+
+      // Load patterns.json and populate preview and totals
+      (async function loadHome() {
+        try {
+          const res = await fetch('/patterns.json');
+          if (!res.ok) return;
+          const data = await res.json();
+          const items = data.items || [];
+
+          const sectionsMap = new Map();
+          items.forEach(it => {
+            const sectionName = it.section || 'Misc';
+            const patternNumber = it.pattern_number || 0;
+            const patternName = it.pattern || 'Pattern';
+            const tag = it.tag || '';
+            const m = String(tag).match(/^\s*(\d+)\.\s*(.+)$/);
+            const id = m ? String(m[1]) : '';
+            const pname = m ? m[2].trim() : tag;
+
+            if (!sectionsMap.has(sectionName)) {
+              sectionsMap.set(sectionName, { name: sectionName, patterns: new Map(), total:0 });
+            }
+            const sec = sectionsMap.get(sectionName);
+            const pkey = patternNumber + '::' + patternName;
+            if (!sec.patterns.has(pkey)) sec.patterns.set(pkey, { number: patternNumber, name: patternName, problems: [] });
+            const pat = sec.patterns.get(pkey);
+            if (id) {
+              pat.problems.push({ id, name: pname });
+              sec.total++;
+            }
+          });
+
+          const sections = Array.from(sectionsMap.values()).map(s=>({name:s.name, patterns:Array.from(s.patterns.values()), total:s.total}));
+
+          // Update total problems counter
+          const totalProblems = sections.reduce((sum,s)=> sum + s.total, 0);
+          const totalEl = document.querySelector('[data-counter]');
+          if (totalEl) {
+            totalEl.dataset.counter = totalProblems;
+            animateCounter(totalEl);
+          }
+
+          // Render preview cards
+          const preview = document.getElementById('patternPreview');
+          if (preview) {
+            preview.innerHTML = sections.map((s, i) => {
+              const tags = s.patterns.slice(0,3).map(p=>`<span class="pattern-tag">${escapeHtml(p.name)}</span>`).join(' ');
+              return `<div class="glass-card reveal reveal-delay-${(i%4)+1}"><h3 style="font-size:1rem;font-weight:600;margin-bottom:12px;">${escapeHtml(s.name)}</h3><div style="margin-bottom:12px;">${tags}</div><div style="font-size:0.75rem;color:var(--text-muted);">${s.total} problems</div></div>`;
+            }).join('');
+            setTimeout(initScrollReveal, 100);
+          }
+        } catch (e) {
+          console.error('Failed loading patterns for home', e);
+        }
+      })();
+    });
+  </script>
+</body>
+</html>

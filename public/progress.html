@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeetCode Tracker - Progress</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body data-page="progress">
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container">
+      <a href="/" class="nav-brand">
+        LeetCode Tracker<span class="accent-dot"></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/" data-page="home">Home</a></li>
+        <li><a href="/questions.html" data-page="questions">Questions</a></li>
+        <li><a href="/progress.html" data-page="progress" class="active">Progress</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+    <div class="nav-mobile">
+      <a href="/" data-page="home">Home</a>
+      <a href="/questions.html" data-page="questions">Questions</a>
+      <a href="/progress.html" data-page="progress">Progress</a>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section style="padding-top:100px;padding-bottom:32px;">
+    <div class="container">
+      <div class="reveal">
+        <h1 style="font-size:2.5rem;margin-bottom:8px;">Your Progress</h1>
+        <p class="text-secondary">Visualize your coding journey. Every problem solved is a step forward.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Row -->
+  <section style="padding:32px 0 48px;">
+    <div class="container">
+      <div class="grid-3">
+        <div class="glass-card reveal text-center">
+          <div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:12px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            <span style="font-size:0.75rem;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.05em;">Total Solved</span>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:2.5rem;font-weight:700;" data-counter="42" id="statTotal">0</div>
+          <div style="font-size:0.75rem;color:var(--accent);margin-top:4px;">Keep pushing!</div>
+        </div>
+
+        <div class="glass-card reveal reveal-delay-1 text-center">
+          <div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:12px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            <span style="font-size:0.75rem;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.05em;">Completion Rate</span>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:2.5rem;font-weight:700;" data-counter="28" id="statRate">0</div>
+          <div style="font-size:0.75rem;color:var(--accent);margin-top:4px;">of 150 total</div>
+        </div>
+
+        <div class="glass-card reveal reveal-delay-2 text-center">
+          <div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:12px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span style="font-size:0.75rem;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.05em;">Days Active</span>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:2.5rem;font-weight:700;" data-counter="14" id="statDays">0</div>
+          <div style="font-size:0.75rem;color:var(--accent);margin-top:4px;">this month</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Difficulty Breakdown (Donut Charts) -->
+  <section class="section-padding" style="padding-top:48px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Difficulty Breakdown</h2>
+        <p class="text-secondary">Your solved problems by difficulty level</p>
+      </div>
+      <div class="grid-3">
+        <div class="glass-card reveal reveal-delay-1" style="text-align:center;padding:32px;">
+          <div class="donut-chart" id="donutEasy" style="margin:0 auto 16px;"></div>
+          <div style="font-weight:600;font-size:1rem;margin-bottom:4px;">Easy</div>
+          <div style="font-family:var(--font-mono);font-size:0.875rem;color:var(--text-secondary);">15 / 40</div>
+          <div style="font-family:var(--font-mono);font-size:1.25rem;color:var(--easy);font-weight:700;margin-top:4px;">37.5%</div>
+        </div>
+
+        <div class="glass-card reveal reveal-delay-2" style="text-align:center;padding:32px;">
+          <div class="donut-chart" id="donutMedium" style="margin:0 auto 16px;"></div>
+          <div style="font-weight:600;font-size:1rem;margin-bottom:4px;">Medium</div>
+          <div style="font-family:var(--font-mono);font-size:0.875rem;color:var(--text-secondary);">20 / 70</div>
+          <div style="font-family:var(--font-mono);font-size:1.25rem;color:var(--medium);font-weight:700;margin-top:4px;">28.6%</div>
+        </div>
+
+        <div class="glass-card reveal reveal-delay-3" style="text-align:center;padding:32px;">
+          <div class="donut-chart" id="donutHard" style="margin:0 auto 16px;"></div>
+          <div style="font-weight:600;font-size:1rem;margin-bottom:4px;">Hard</div>
+          <div style="font-family:var(--font-mono);font-size:0.875rem;color:var(--text-secondary);">7 / 40</div>
+          <div style="font-family:var(--font-mono);font-size:1.25rem;color:var(--hard);font-weight:700;margin-top:4px;">17.5%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Weekly Activity (Bar Chart) -->
+  <section class="section-padding" style="padding-top:48px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Weekly Activity</h2>
+        <p class="text-secondary">Problems solved per day over the last 7 days</p>
+      </div>
+      <div class="glass-card reveal" style="padding:32px;">
+        <canvas id="weeklyChart" style="width:100%;height:320px;"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pattern Progress -->
+  <section class="section-padding" style="padding-top:48px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Pattern Progress</h2>
+        <p class="text-secondary">Completion rate for each problem pattern</p>
+      </div>
+      <div class="glass-card reveal" style="padding:24px 28px;">
+        <div id="patternProgress">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Motivational Quotes -->
+  <section class="section-padding" style="padding-top:48px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Words of Wisdom</h2>
+        <p class="text-secondary">Fuel for your coding journey</p>
+      </div>
+      <div class="grid-2">
+        <div class="glass-card quote-card reveal reveal-delay-1">
+          <span class="quote-mark">&ldquo;</span>
+          <p>The only way to do great work is to love what you do.</p>
+          <div class="author">— Steve Jobs</div>
+        </div>
+
+        <div class="glass-card quote-card reveal reveal-delay-2">
+          <span class="quote-mark">&ldquo;</span>
+          <p>Success is not final, failure is not fatal: it is the courage to continue that counts.</p>
+          <div class="author">— Winston Churchill</div>
+        </div>
+
+        <div class="glass-card quote-card reveal reveal-delay-3">
+          <span class="quote-mark">&ldquo;</span>
+          <p>The best way to predict the future is to invent it.</p>
+          <div class="author">— Alan Kay</div>
+        </div>
+
+        <div class="glass-card quote-card reveal reveal-delay-4">
+          <span class="quote-mark">&ldquo;</span>
+          <p>Every expert was once a beginner.</p>
+          <div class="author">— Helen Hayes</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>LeetCode Tracker — Built for focused practice</p>
+    </div>
+  </footer>
+
+  <script src="/js/shared.js"></script>
+  <script>
+    // ==========================================
+    // Progress Page Logic
+    // ==========================================
+
+    // Weekly activity data (placeholder)
+    const weeklyData = [3, 5, 2, 7, 4, 6, 8];
+    const weeklyLabels = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+
+    function renderPatternProgress(patternData) {
+      const container = document.getElementById('patternProgress');
+      if (!container) return;
+
+      let html = '';
+      patternData.forEach((p, i) => {
+        html += `
+          <div class="pattern-progress-row reveal reveal-delay-${Math.min(i + 1, 4)}">
+            <div class="pattern-progress-name">${escapeHtml(p.name)}</div>
+            <div class="pattern-progress-bar">
+              <div class="pattern-progress-fill" style="width:0%;" data-width="${p.percent}"></div>
+            </div>
+            <div class="pattern-progress-pct">${Math.round(p.percent)}%</div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+
+      // Animate bars after a short delay
+      setTimeout(() => {
+        container.querySelectorAll('.pattern-progress-fill').forEach(bar => {
+          bar.style.width = bar.dataset.width + '%';
+        });
+      }, 300);
+    }
+
+    // Initialize everything
+    document.addEventListener('DOMContentLoaded', () => {
+      // Load patterns.json and compute progress
+      (async function loadProgress() {
+        try {
+          const res = await fetch('/patterns.json');
+          if (!res.ok) return;
+          const data = await res.json();
+          const items = data.items || [];
+
+          const sectionsMap = new Map();
+          items.forEach(it => {
+            const sectionName = it.section || 'Misc';
+            const patternNumber = it.pattern_number || 0;
+            const patternName = it.pattern || 'Pattern';
+            const tag = it.tag || '';
+            const m = String(tag).match(/^\s*(\d+)\.\s*(.+)$/);
+            const id = m ? String(m[1]) : '';
+            const pname = m ? m[2].trim() : tag;
+
+            if (!sectionsMap.has(sectionName)) {
+              sectionsMap.set(sectionName, { name: sectionName, patterns: new Map(), total:0 });
+            }
+            const sec = sectionsMap.get(sectionName);
+            const pkey = patternNumber + '::' + patternName;
+            if (!sec.patterns.has(pkey)) sec.patterns.set(pkey, { number: patternNumber, name: patternName, problems: [] });
+            const pat = sec.patterns.get(pkey);
+            if (id) {
+              pat.problems.push({ id, name: pname });
+              sec.total++;
+            }
+          });
+
+          const sections = Array.from(sectionsMap.values()).map(s=>({name:s.name, patterns:Array.from(s.patterns.values()), total:s.total}));
+          const totalCount = sections.reduce((sum,s)=> sum + s.total, 0);
+          const solved = getSolved();
+          const solvedCount = solved.length;
+          const completionRate = totalCount === 0 ? 0 : Math.round((solvedCount / totalCount) * 100);
+
+          // Update counters
+          const statTotal = document.getElementById('statTotal');
+          const statRate = document.getElementById('statRate');
+          if (statTotal) { statTotal.dataset.counter = solvedCount; statTotal.textContent = solvedCount; }
+          if (statRate) { statRate.dataset.counter = completionRate; statRate.textContent = completionRate; }
+
+          // Update donuts (use overall completion for medium donut)
+          createDonutChart('donutEasy', 0, '#10B981');
+          createDonutChart('donutMedium', completionRate, '#F59E0B');
+          createDonutChart('donutHard', 0, '#EF4444');
+
+          // Draw bar chart
+          drawBarChart('weeklyChart', weeklyData, weeklyLabels);
+
+          // Build pattern progress list
+          const patternData = [];
+          sections.forEach(s => {
+            s.patterns.forEach(p => {
+              const total = p.problems.length || 0;
+              const solvedIn = p.problems.filter(pr => solved.includes(pr.id)).length;
+              const pct = total === 0 ? 0 : (solvedIn / total) * 100;
+              patternData.push({ name: `${s.name} — ${p.name}`, percent: pct });
+            });
+          });
+
+          renderPatternProgress(patternData);
+          setTimeout(initScrollReveal, 100);
+        } catch (e) {
+          console.error('Failed loading patterns for progress', e);
+        }
+      })();
+    });
+
+    // Redraw chart on resize
+    let resizeTimeout;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimeout);
+      resizeTimeout = setTimeout(() => {
+        drawBarChart('weeklyChart', weeklyData, weeklyLabels);
+      }, 200);
+    });
+  </script>
+</body>
+</html>

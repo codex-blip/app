@@ -1,0 +1,2628 @@
+{
+  "source_file": "Copy of Thita patterns Sheet - Swati's Leetcode Pattern Sheet.pdf",
+  "item_count": 437,
+  "items": [
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 1,
+      "pattern": "Converging",
+      "tag": "11. Container With Most Water"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 1,
+      "pattern": "Converging",
+      "tag": "15. 3Sum"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 1,
+      "pattern": "Converging",
+      "tag": "16. 3Sum Closest"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 1,
+      "pattern": "Converging",
+      "tag": "18. 4Sum"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 1,
+      "pattern": "Converging",
+      "tag": "167. Two Sum II - Input Array Is Sorted"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 1,
+      "pattern": "Converging",
+      "tag": "349. Intersection of Two Arrays"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 1,
+      "pattern": "Converging",
+      "tag": "881. Boats to Save People"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 1,
+      "pattern": "Converging",
+      "tag": "977. Squares of a Sorted Array"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 1,
+      "pattern": "Converging",
+      "tag": "259. 3Sum Smaller"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 2,
+      "pattern": "Fast & Slow",
+      "tag": "141. Linked List Cycle"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 2,
+      "pattern": "Fast & Slow",
+      "tag": "202. Happy Number"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 2,
+      "pattern": "Fast & Slow",
+      "tag": "287. Find the Duplicate Number"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 2,
+      "pattern": "Fast & Slow",
+      "tag": "392. Is Subsequence"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 3,
+      "pattern": "Fixed Separation",
+      "tag": "19. Remove Nth Node From End of List"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 3,
+      "pattern": "Fixed Separation",
+      "tag": "876. Middle of the Linked List"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 3,
+      "pattern": "Fixed Separation",
+      "tag": "2095. Delete the Middle Node of a Linked List"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 4,
+      "pattern": "In-place Array Modification",
+      "tag": "26. Remove Duplicates from Sorted Array"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 4,
+      "pattern": "In-place Array Modification",
+      "tag": "27. Remove Element"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 4,
+      "pattern": "In-place Array Modification",
+      "tag": "75. Sort Colors"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 4,
+      "pattern": "In-place Array Modification",
+      "tag": "80. Remove Duplicates from Sorted Array II"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 4,
+      "pattern": "In-place Array Modification",
+      "tag": "283. Move Zeroes"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 4,
+      "pattern": "In-place Array Modification",
+      "tag": "443. String Compression"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 4,
+      "pattern": "In-place Array Modification",
+      "tag": "905. Sort Array By Parity"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 4,
+      "pattern": "In-place Array Modification",
+      "tag": "2337. Move Pieces to Obtain a String"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 4,
+      "pattern": "In-place Array Modification",
+      "tag": "2938. Separate Black and White Balls"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 5,
+      "pattern": "String Comparison with special characters",
+      "tag": "844. Backspace String Compare"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 5,
+      "pattern": "String Comparison with special characters",
+      "tag": "1598. Crawler Log Folder"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 5,
+      "pattern": "String Comparison with special characters",
+      "tag": "2390. Removing Stars From a String"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 6,
+      "pattern": "Expanding From Center",
+      "tag": "5. Longest Palindromic Substring"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 6,
+      "pattern": "Expanding From Center",
+      "tag": "647. Palindromic Substrings"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 7,
+      "pattern": "String Reversal",
+      "tag": "151. Reverse Words in a String"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 7,
+      "pattern": "String Reversal",
+      "tag": "344. Reverse String"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 7,
+      "pattern": "String Reversal",
+      "tag": "345. Reverse Vowels of a String"
+    },
+    {
+      "section": "Two Pointer Patterns",
+      "pattern_number": 7,
+      "pattern": "String Reversal",
+      "tag": "541. Reverse String II"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 8,
+      "pattern": "Fixed Size",
+      "tag": "346. Moving Average from Data Stream"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 8,
+      "pattern": "Fixed Size",
+      "tag": "643. Maximum Average Subarray I"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 8,
+      "pattern": "Fixed Size",
+      "tag": "2985. Calculate Compressed Mean"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 8,
+      "pattern": "Fixed Size",
+      "tag": "3254. Find the Power of K-Size Subarrays I"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 8,
+      "pattern": "Fixed Size",
+      "tag": "3318. Find X-Sum of All K-Long Subarrays I"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "3. Longest Substring Without Repeating Characters"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "76. Minimum Window Substring"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "209. Minimum Size Subarray Sum"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "219. Contains Duplicate II"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "424. Longest Repeating Character Replacement"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "713. Subarray Product Less Than K"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "904. Fruit Into Baskets"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "1004. Max Consecutive Ones III"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "1493. Longest Subarray of 1's After Deleting One Element"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "1658. Minimum Operations to Reduce X to Zero"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "1838. Frequency of the Most Frequent Element"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "2461. Maximum Sum of Distinct Subarrays With Length K"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "2516. Take K of Each Character From Left and Right"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "2762. Continuous Subarrays"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "2779. Maximum Beauty of an Array After Applying Operation"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "2981. Find Longest Special Substring That Occurs Thrice I"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "3026. Maximum Good Subarray Sum"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "3346. Maximum Frequency of an Element After Performing Operations I"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 9,
+      "pattern": "Variable Size",
+      "tag": "3347. Maximum Frequency of an Element After Performing Operations II"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 10,
+      "pattern": "Monotonic Queue for Max/Min",
+      "tag": "239. Sliding Window Maximum"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 10,
+      "pattern": "Monotonic Queue for Max/Min",
+      "tag": "862. Shortest Subarray with Sum at Least K"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 10,
+      "pattern": "Monotonic Queue for Max/Min",
+      "tag": "1696. Jump Game VI"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 11,
+      "pattern": "Character Frequency Matching",
+      "tag": "1. Two Sum"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 11,
+      "pattern": "Character Frequency Matching",
+      "tag": "438. Find All Anagrams in a String"
+    },
+    {
+      "section": "Sliding Window Patterns",
+      "pattern_number": 11,
+      "pattern": "Character Frequency Matching",
+      "tag": "567. Permutation in String"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 12,
+      "pattern": "Level Order Traversal",
+      "tag": "102. Binary Tree Level Order Traversal"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 12,
+      "pattern": "Level Order Traversal",
+      "tag": "103. Binary Tree Zigzag Level Order Traversal"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 12,
+      "pattern": "Level Order Traversal",
+      "tag": "199. Binary Tree Right Side View"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 12,
+      "pattern": "Level Order Traversal",
+      "tag": "515. Find Largest Value in Each Tree Row"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 12,
+      "pattern": "Level Order Traversal",
+      "tag": "1161. Maximum Level Sum of a Binary Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 13,
+      "pattern": "Recursive Preorder Traversal",
+      "tag": "100. Same Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 13,
+      "pattern": "Recursive Preorder Traversal",
+      "tag": "101. Symmetric Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 13,
+      "pattern": "Recursive Preorder Traversal",
+      "tag": "105. Construct Binary Tree from Preorder and Inorder Traversal"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 13,
+      "pattern": "Recursive Preorder Traversal",
+      "tag": "114. Flatten Binary Tree to Linked List"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 13,
+      "pattern": "Recursive Preorder Traversal",
+      "tag": "226. Invert Binary Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 13,
+      "pattern": "Recursive Preorder Traversal",
+      "tag": "257. Binary Tree Paths"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 13,
+      "pattern": "Recursive Preorder Traversal",
+      "tag": "988. Smallest String Starting From Leaf"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 14,
+      "pattern": "Recursive Inorder Traversal",
+      "tag": "94. Binary Tree Inorder Traversal"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 14,
+      "pattern": "Recursive Inorder Traversal",
+      "tag": "98. Validate Binary Search Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 14,
+      "pattern": "Recursive Inorder Traversal",
+      "tag": "173. Binary Search Tree Iterator"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 14,
+      "pattern": "Recursive Inorder Traversal",
+      "tag": "230. Kth Smallest Element in a BST"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 14,
+      "pattern": "Recursive Inorder Traversal",
+      "tag": "501. Find Mode in Binary Search Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 14,
+      "pattern": "Recursive Inorder Traversal",
+      "tag": "530. Minimum Absolute Difference in BST"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "104. Maximum Depth of Binary Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "110. Balanced Binary Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "124. Binary Tree Maximum Path Sum"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "145. Binary Tree Postorder Traversal"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "337. House Robber III"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "366. Find Leaves of Binary Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "543. Diameter of Binary Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "863. All Nodes Distance K in Binary Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "1110. Delete Nodes And Return Forest"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 15,
+      "pattern": "Recursive Postorder Traversal",
+      "tag": "2458. Height of Binary Tree After Subtree Removal Queries"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 16,
+      "pattern": "Lowest Common Ancestor",
+      "tag": "235. Lowest Common Ancestor of a Binary Search Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 16,
+      "pattern": "Lowest Common Ancestor",
+      "tag": "236. Lowest Common Ancestor of a Binary Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 17,
+      "pattern": "Serialization and Deserialization",
+      "tag": "297. Serialize and Deserialize Binary Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 17,
+      "pattern": "Serialization and Deserialization",
+      "tag": "572. Subtree of Another Tree"
+    },
+    {
+      "section": "Tree Traversal Patterns (DFS & BFS)",
+      "pattern_number": 17,
+      "pattern": "Serialization and Deserialization",
+      "tag": "652. Find Duplicate Subtrees"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "130. Surrounded Regions"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "200. Number of Islands"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "417. Pacific Atlantic Water Flow"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "547. Number of Provinces"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "695. Max Area of Island"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "733. Flood Fill"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "841. Keys and Rooms"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "1020. Number of Enclaves"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "1254. Number of Closed Islands"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "1905. Count Sub Islands"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 18,
+      "pattern": "DFS - Connected Components / Island Counting",
+      "tag": "2101. Detonate the Maximum Bombs"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 19,
+      "pattern": "BFS - Connected Components / Island Counting",
+      "tag": "542. 01 Matrix"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 19,
+      "pattern": "BFS - Connected Components / Island Counting",
+      "tag": "994. Rotting Oranges"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 19,
+      "pattern": "BFS - Connected Components / Island Counting",
+      "tag": "1091. Shortest Path in Binary Matrix"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 20,
+      "pattern": "DFS - Cycle Detection",
+      "tag": "207. Course Schedule"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 20,
+      "pattern": "DFS - Cycle Detection",
+      "tag": "210. Course Schedule II"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 20,
+      "pattern": "DFS - Cycle Detection",
+      "tag": "802. Find Eventual Safe States"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 20,
+      "pattern": "DFS - Cycle Detection",
+      "tag": "1059. All Paths from Source Lead to Destination"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 21,
+      "pattern": "BFS - Topological Sort(Kahn's Algorithm)",
+      "tag": "210. Course Schedule II"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 21,
+      "pattern": "BFS - Topological Sort(Kahn's Algorithm)",
+      "tag": "269. Alien Dictionary"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 21,
+      "pattern": "BFS - Topological Sort(Kahn's Algorithm)",
+      "tag": "310. Minimum Height Trees"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 21,
+      "pattern": "BFS - Topological Sort(Kahn's Algorithm)",
+      "tag": "444. Sequence Reconstruction"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 21,
+      "pattern": "BFS - Topological Sort(Kahn's Algorithm)",
+      "tag": "1136. Parallel Courses"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 21,
+      "pattern": "BFS - Topological Sort(Kahn's Algorithm)",
+      "tag": "1857. Largest Color Value in a Directed Graph"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 21,
+      "pattern": "BFS - Topological Sort(Kahn's Algorithm)",
+      "tag": "2050. Parallel Courses III"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 21,
+      "pattern": "BFS - Topological Sort(Kahn's Algorithm)",
+      "tag": "2115. Find All Possible Recipes from Given Supplies"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 21,
+      "pattern": "BFS - Topological Sort(Kahn's Algorithm)",
+      "tag": "2392. Build a Matrix With Conditions"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 22,
+      "pattern": "Deep Copy / Cloning",
+      "tag": "133. Clone Graph"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 22,
+      "pattern": "Deep Copy / Cloning",
+      "tag": "1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 22,
+      "pattern": "Deep Copy / Cloning",
+      "tag": "138. Copy List with Random Pointer"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 22,
+      "pattern": "Deep Copy / Cloning",
+      "tag": "1490. Clone N-ary Tree"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "743. Network Delay Time"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "778. Swim in Rising Water"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "1514. Path with Maximum Probability"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "1631. Path With Minimum Effort"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "1976. Number of Ways to Arrive at Destination"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "2045. Second Minimum Time to Reach Destination"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "2203. Minimum Weighted Subgraph With the Required Paths"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "2290. Minimum Obstacle Removal to Reach Corner"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "2577. Minimum Time to Visit a Cell In a Grid"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 23,
+      "pattern": "Shortest Path",
+      "tag": "2812. Find the Safest Path in a Grid"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 24,
+      "pattern": "Shortest Path (Bellman-Ford / BFS+K)",
+      "tag": "787. Cheapest Flights Within K Stops"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 24,
+      "pattern": "Shortest Path (Bellman-Ford / BFS+K)",
+      "tag": "1129. Shortest Path with Alternating Colors"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "200. Number of Islands"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "261. Graph Valid Tree"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "305. Number of Islands II"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "323. Number of Connected Components in an Undirected Graph"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "547. Number of Provinces"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "684. Redundant Connection"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "721. Accounts Merge"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "737. Sentence Similarity II"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "947. Most Stones Removed with Same Row or Column"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "952. Largest Component Size by Common Factor"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "959. Regions Cut By Slashes"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 25,
+      "pattern": "Union-Find",
+      "tag": "1101. The Earliest Moment When Everyone Become Friends"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 26,
+      "pattern": "Strongly Connected Components (Kosaraju / Tarjan)",
+      "tag": "210. Course Schedule II"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 26,
+      "pattern": "Strongly Connected Components (Kosaraju / Tarjan)",
+      "tag": "547. Number of Provinces"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 26,
+      "pattern": "Strongly Connected Components (Kosaraju / Tarjan)",
+      "tag": "1192. Critical Connections in a Network"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 26,
+      "pattern": "Strongly Connected Components (Kosaraju / Tarjan)",
+      "tag": "2127. Maximum Employees to Be Invited to a Meeting"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 27,
+      "pattern": "Bridges & Articulation Points (Tarjan low-link)",
+      "tag": "1192. Critical Connections in a Network"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 27,
+      "pattern": "Bridges & Articulation Points (Tarjan low-link)",
+      "tag": "2360. Longest Cycle in a Graph"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 28,
+      "pattern": "Minimum Spanning Tree (Kruskal / Prim / DSU + heap)",
+      "tag": "1135. Connecting Cities With Minimum Cost"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 28,
+      "pattern": "Minimum Spanning Tree (Kruskal / Prim / DSU + heap)",
+      "tag": "1584. Min Cost to Connect All Points"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 28,
+      "pattern": "Minimum Spanning Tree (Kruskal / Prim / DSU + heap)",
+      "tag": "1168. Optimize Water Distribution in a Village"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 28,
+      "pattern": "Minimum Spanning Tree (Kruskal / Prim / DSU + heap)",
+      "tag": "1489. Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 29,
+      "pattern": "Bidirectional BFS",
+      "tag": "127. Word Ladder"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 29,
+      "pattern": "Bidirectional BFS",
+      "tag": "126. Word Ladder II"
+    },
+    {
+      "section": "Graph Traversal Patterns (DFS & BFS)",
+      "pattern_number": 29,
+      "pattern": "Bidirectional BFS",
+      "tag": "815. Bus Routes"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 30,
+      "pattern": "Fibonacci Style",
+      "tag": "70. Climbing Stairs"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 30,
+      "pattern": "Fibonacci Style",
+      "tag": "91. Decode Ways"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 30,
+      "pattern": "Fibonacci Style",
+      "tag": "198. House Robber"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 30,
+      "pattern": "Fibonacci Style",
+      "tag": "213. House Robber II"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 30,
+      "pattern": "Fibonacci Style",
+      "tag": "337. House Robber III"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 30,
+      "pattern": "Fibonacci Style",
+      "tag": "509. Fibonacci Number"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 30,
+      "pattern": "Fibonacci Style",
+      "tag": "740. Delete and Earn"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 30,
+      "pattern": "Fibonacci Style",
+      "tag": "746. Min Cost Climbing Stairs"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 31,
+      "pattern": "Kadane's Algorithm for Max/Min Subarray",
+      "tag": "53. Maximum Subarray"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 31,
+      "pattern": "Kadane's Algorithm for Max/Min Subarray",
+      "tag": "918. Maximum Sum Circular Subarray"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 31,
+      "pattern": "Kadane's Algorithm for Max/Min Subarray",
+      "tag": "2321. Maximum Score Of Spliced Array"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 31,
+      "pattern": "Kadane's Algorithm for Max/Min Subarray",
+      "tag": "1749. Maximum Absolute Sum of Any Subarray"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 31,
+      "pattern": "Kadane's Algorithm for Max/Min Subarray",
+      "tag": "152. Maximum Product Subarray"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 32,
+      "pattern": "Coin Change / Unbounded Knapsack Style",
+      "tag": "322. Coin Change"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 32,
+      "pattern": "Coin Change / Unbounded Knapsack Style",
+      "tag": "377. Combination Sum IV"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 32,
+      "pattern": "Coin Change / Unbounded Knapsack Style",
+      "tag": "518. Coin Change II"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 33,
+      "pattern": "0/1 Knapsack, Subset Sum Style",
+      "tag": "416. Partition Equal Subset Sum"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 33,
+      "pattern": "0/1 Knapsack, Subset Sum Style",
+      "tag": "494. Target Sum"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 34,
+      "pattern": "Word Break Style",
+      "tag": "139. Word Break"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 34,
+      "pattern": "Word Break Style",
+      "tag": "140. Word Break II"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 35,
+      "pattern": "Longest Common Subsequence - LCS",
+      "tag": "1143. Longest Common Subsequence"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 35,
+      "pattern": "Longest Common Subsequence - LCS",
+      "tag": "1092. Shortest Common Supersequence"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 35,
+      "pattern": "Longest Common Subsequence - LCS",
+      "tag": "1312. Minimum Insertion Steps to Make a String Palindrome"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 36,
+      "pattern": "Edit Distance / Levenshtein Distance",
+      "tag": "72. Edit Distance"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 36,
+      "pattern": "Edit Distance / Levenshtein Distance",
+      "tag": "583. Delete Operation for Two Strings"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 36,
+      "pattern": "Edit Distance / Levenshtein Distance",
+      "tag": "712. Minimum ASCII Delete Sum for Two Strings"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 37,
+      "pattern": "Unique Paths on Grid",
+      "tag": "62. Unique Paths"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 37,
+      "pattern": "Unique Paths on Grid",
+      "tag": "63. Unique Paths II"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 37,
+      "pattern": "Unique Paths on Grid",
+      "tag": "64. Minimum Path Sum"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 37,
+      "pattern": "Unique Paths on Grid",
+      "tag": "120. Triangle"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 37,
+      "pattern": "Unique Paths on Grid",
+      "tag": "221. Maximal Square"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 37,
+      "pattern": "Unique Paths on Grid",
+      "tag": "931. Minimum Falling Path Sum"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 37,
+      "pattern": "Unique Paths on Grid",
+      "tag": "1277. Count Square Submatrices with All Ones"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 38,
+      "pattern": "Interval DP",
+      "tag": "312. Burst Balloons"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 38,
+      "pattern": "Interval DP",
+      "tag": "546. Remove Boxes"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 39,
+      "pattern": "Catalan Numbers",
+      "tag": "95. Unique Binary Search Trees II"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 39,
+      "pattern": "Catalan Numbers",
+      "tag": "96. Unique Binary Search Trees"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 39,
+      "pattern": "Catalan Numbers",
+      "tag": "241. Different Ways to Add Parentheses"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 40,
+      "pattern": "Longest Increasing Subsequence",
+      "tag": "300. Longest Increasing Subsequence"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 40,
+      "pattern": "Longest Increasing Subsequence",
+      "tag": "354. Russian Doll Envelopes"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 40,
+      "pattern": "Longest Increasing Subsequence",
+      "tag": "1671. Minimum Number of Removals to Make Mountain Array"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 40,
+      "pattern": "Longest Increasing Subsequence",
+      "tag": "2407. Longest Increasing Subsequence II"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 41,
+      "pattern": "Stock problems",
+      "tag": "121. Best Time to Buy and Sell Stock"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 41,
+      "pattern": "Stock problems",
+      "tag": "122. Best Time to Buy and Sell Stock II"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 41,
+      "pattern": "Stock problems",
+      "tag": "123. Best Time to Buy and Sell Stock III"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 41,
+      "pattern": "Stock problems",
+      "tag": "188. Best Time to Buy and Sell Stock IV"
+    },
+    {
+      "section": "Dynamic Programming (DP) Patterns",
+      "pattern_number": 41,
+      "pattern": "Stock problems",
+      "tag": "309. Best Time to Buy and Sell Stock with Cooldown"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 42,
+      "pattern": "Top K Elements",
+      "tag": "215. Kth Largest Element in an Array"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 42,
+      "pattern": "Top K Elements",
+      "tag": "347. Top K Frequent Elements"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 42,
+      "pattern": "Top K Elements",
+      "tag": "451. Sort Characters By Frequency"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 42,
+      "pattern": "Top K Elements",
+      "tag": "506. Relative Ranks"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 42,
+      "pattern": "Top K Elements",
+      "tag": "703. Kth Largest Element in a Stream"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 42,
+      "pattern": "Top K Elements",
+      "tag": "973. K Closest Points to Origin"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 42,
+      "pattern": "Top K Elements",
+      "tag": "1046. Last Stone Weight"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 42,
+      "pattern": "Top K Elements",
+      "tag": "2558. Take Gifts From the Richest Pile"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 43,
+      "pattern": "Two Heaps for Median Finding",
+      "tag": "295. Find Median from Data Stream"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 43,
+      "pattern": "Two Heaps for Median Finding",
+      "tag": "1825. Finding MK Average"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 44,
+      "pattern": "K-way Merge",
+      "tag": "23. Merge k Sorted Lists"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 44,
+      "pattern": "K-way Merge",
+      "tag": "373. Find K Pairs with Smallest Sums"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 44,
+      "pattern": "K-way Merge",
+      "tag": "378. Kth Smallest Element in a Sorted Matrix"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 44,
+      "pattern": "K-way Merge",
+      "tag": "632. Smallest Range Covering Elements from K Lists"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 45,
+      "pattern": "Scheduling / Minimum Cost",
+      "tag": "253. Meeting Rooms II"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 45,
+      "pattern": "Scheduling / Minimum Cost",
+      "tag": "767. Reorganize String"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 45,
+      "pattern": "Scheduling / Minimum Cost",
+      "tag": "857. Minimum Cost to Hire K Workers"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 45,
+      "pattern": "Scheduling / Minimum Cost",
+      "tag": "1642. Furthest Building You Can Reach"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 45,
+      "pattern": "Scheduling / Minimum Cost",
+      "tag": "1792. Maximum Average Pass Ratio"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 45,
+      "pattern": "Scheduling / Minimum Cost",
+      "tag": "1834. Single-Threaded CPU"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 45,
+      "pattern": "Scheduling / Minimum Cost",
+      "tag": "1942. The Number of the Smallest Unoccupied Chair"
+    },
+    {
+      "section": "Heap (Priority Queue) Patterns",
+      "pattern_number": 45,
+      "pattern": "Scheduling / Minimum Cost",
+      "tag": "2402. Meeting Rooms III"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 46,
+      "pattern": "Subsets (Include/Exclude)",
+      "tag": "17. Letter Combinations of a Phone Number"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 46,
+      "pattern": "Subsets (Include/Exclude)",
+      "tag": "77. Combinations"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 46,
+      "pattern": "Subsets (Include/Exclude)",
+      "tag": "78. Subsets"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 46,
+      "pattern": "Subsets (Include/Exclude)",
+      "tag": "90. Subsets II"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 47,
+      "pattern": "Permutations",
+      "tag": "31. Next Permutation"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 47,
+      "pattern": "Permutations",
+      "tag": "46. Permutations"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 47,
+      "pattern": "Permutations",
+      "tag": "60. Permutation Sequence"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 48,
+      "pattern": "Combination Sum",
+      "tag": "39. Combination Sum"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 48,
+      "pattern": "Combination Sum",
+      "tag": "40. Combination Sum II"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 49,
+      "pattern": "Parentheses Generation",
+      "tag": "22. Generate Parentheses"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 49,
+      "pattern": "Parentheses Generation",
+      "tag": "301. Remove Invalid Parentheses"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 50,
+      "pattern": "Word Search / Path Finding in Grid",
+      "tag": "79. Word Search"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 50,
+      "pattern": "Word Search / Path Finding in Grid",
+      "tag": "212. Word Search II"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 50,
+      "pattern": "Word Search / Path Finding in Grid",
+      "tag": "2018. Check if Word Can Be Placed In Crossword"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 51,
+      "pattern": "N-Queens / Constraint Satisfaction",
+      "tag": "37. Sudoku Solver"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 51,
+      "pattern": "N-Queens / Constraint Satisfaction",
+      "tag": "51. N-Queens"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 52,
+      "pattern": "Palindrome Partitioning",
+      "tag": "131. Palindrome Partitioning"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 52,
+      "pattern": "Palindrome Partitioning",
+      "tag": "132. Palindrome Partitioning II"
+    },
+    {
+      "section": "Backtracking Patterns",
+      "pattern_number": 52,
+      "pattern": "Palindrome Partitioning",
+      "tag": "1457. Pseudo-Palindromic Paths in a Binary Tree"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 53,
+      "pattern": "Interval Merging/Scheduling",
+      "tag": "56. Merge Intervals"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 53,
+      "pattern": "Interval Merging/Scheduling",
+      "tag": "57. Insert Interval"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 53,
+      "pattern": "Interval Merging/Scheduling",
+      "tag": "759. Employee Free Time"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 53,
+      "pattern": "Interval Merging/Scheduling",
+      "tag": "986. Interval List Intersections"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 53,
+      "pattern": "Interval Merging/Scheduling",
+      "tag": "2406. Divide Intervals Into Minimum Number of Groups"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 54,
+      "pattern": "Jump Game Reachability/Minimization",
+      "tag": "45. Jump Game II"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 54,
+      "pattern": "Jump Game Reachability/Minimization",
+      "tag": "55. Jump Game"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 55,
+      "pattern": "Buy/Sell Stock",
+      "tag": "121. Best Time to Buy and Sell Stock"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 55,
+      "pattern": "Buy/Sell Stock",
+      "tag": "122. Best Time to Buy and Sell Stock II"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 56,
+      "pattern": "Gas Station Circuit",
+      "tag": "134. Gas Station"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 56,
+      "pattern": "Gas Station Circuit",
+      "tag": "2202. Maximize the Topmost Element After K Moves"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 57,
+      "pattern": "Task Scheduling",
+      "tag": "621. Task Scheduler"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 57,
+      "pattern": "Task Scheduling",
+      "tag": "767. Reorganize String"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 57,
+      "pattern": "Task Scheduling",
+      "tag": "1054. Distant Barcodes"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 58,
+      "pattern": "Sorting Based",
+      "tag": "455. Assign Cookies"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 58,
+      "pattern": "Sorting Based",
+      "tag": "135. Candy"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 58,
+      "pattern": "Sorting Based",
+      "tag": "406. Queue Reconstruction by Height"
+    },
+    {
+      "section": "Greedy Patterns",
+      "pattern_number": 58,
+      "pattern": "Sorting Based",
+      "tag": "1029. Two City Scheduling"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 59,
+      "pattern": "On Sorted Array/List",
+      "tag": "35. Search Insert Position"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 59,
+      "pattern": "On Sorted Array/List",
+      "tag": "69. Sqrt(x)"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 59,
+      "pattern": "On Sorted Array/List",
+      "tag": "74. Search a 2D Matrix"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 59,
+      "pattern": "On Sorted Array/List",
+      "tag": "278. First Bad Version"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 59,
+      "pattern": "On Sorted Array/List",
+      "tag": "374. Guess Number Higher or Lower"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 59,
+      "pattern": "On Sorted Array/List",
+      "tag": "540. Single Element in a Sorted Array"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 59,
+      "pattern": "On Sorted Array/List",
+      "tag": "704. Binary Search"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 59,
+      "pattern": "On Sorted Array/List",
+      "tag": "1539. Kth Missing Positive Number"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 60,
+      "pattern": "Find Min/Max in Rotated Sorted Array",
+      "tag": "33. Search in Rotated Sorted Array"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 60,
+      "pattern": "Find Min/Max in Rotated Sorted Array",
+      "tag": "81. Search in Rotated Sorted Array II"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 60,
+      "pattern": "Find Min/Max in Rotated Sorted Array",
+      "tag": "153. Find Minimum in Rotated Sorted Array"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 60,
+      "pattern": "Find Min/Max in Rotated Sorted Array",
+      "tag": "162. Find Peak Element"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 60,
+      "pattern": "Find Min/Max in Rotated Sorted Array",
+      "tag": "852. Peak Index in a Mountain Array"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 60,
+      "pattern": "Find Min/Max in Rotated Sorted Array",
+      "tag": "1095. Find in Mountain Array"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 61,
+      "pattern": "On Answer / Condition Function",
+      "tag": "410. Split Array Largest Sum"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 61,
+      "pattern": "On Answer / Condition Function",
+      "tag": "774. Minimize Max Distance to Gas Station"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 61,
+      "pattern": "On Answer / Condition Function",
+      "tag": "875. Koko Eating Bananas"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 61,
+      "pattern": "On Answer / Condition Function",
+      "tag": "1011. Capacity To Ship Packages 6 Within D Days"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 61,
+      "pattern": "On Answer / Condition Function",
+      "tag": "1482. Minimum Number of Days to Make m Bouquets"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 61,
+      "pattern": "On Answer / Condition Function",
+      "tag": "1760. Minimum Limit of Balls in a Bag"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 61,
+      "pattern": "On Answer / Condition Function",
+      "tag": "2064. Minimized Maximum of Products Distributed to Any Store"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 61,
+      "pattern": "On Answer / Condition Function",
+      "tag": "2226. Maximum Candies Allocated to K Children"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 62,
+      "pattern": "Find First/Last Occurrence",
+      "tag": "34. Find First and Last Position of Element in Sorted Array"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 62,
+      "pattern": "Find First/Last Occurrence",
+      "tag": "658. Find K Closest Elements"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 63,
+      "pattern": "Median / Kth across Two Sorted Arrays",
+      "tag": "4. Median of Two Sorted Arrays"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 63,
+      "pattern": "Median / Kth across Two Sorted Arrays",
+      "tag": "719. Find K-th Smallest Pair Distance"
+    },
+    {
+      "section": "Binary Search Patterns",
+      "pattern_number": 63,
+      "pattern": "Median / Kth across Two Sorted Arrays",
+      "tag": "378. Kth Smallest Element in a Sorted Matrix"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 64,
+      "pattern": "Valid Parentheses Matching",
+      "tag": "20. Valid Parentheses"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 64,
+      "pattern": "Valid Parentheses Matching",
+      "tag": "32. Longest Valid Parentheses"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 64,
+      "pattern": "Valid Parentheses Matching",
+      "tag": "921. Minimum Add to Make Parentheses Valid"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 64,
+      "pattern": "Valid Parentheses Matching",
+      "tag": "1249. Minimum Remove to Make Valid Parentheses"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 64,
+      "pattern": "Valid Parentheses Matching",
+      "tag": "1963. Minimum Number of Swaps to Make the String Balanced"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 65,
+      "pattern": "Monotonic Stack",
+      "tag": "402. Remove K Digits"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 65,
+      "pattern": "Monotonic Stack",
+      "tag": "496. Next Greater Element I"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 65,
+      "pattern": "Monotonic Stack",
+      "tag": "503. Next Greater Element II"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 65,
+      "pattern": "Monotonic Stack",
+      "tag": "739. Daily Temperatures"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 65,
+      "pattern": "Monotonic Stack",
+      "tag": "901. Online Stock Span"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 65,
+      "pattern": "Monotonic Stack",
+      "tag": "907. Sum of Subarray Minimums"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 65,
+      "pattern": "Monotonic Stack",
+      "tag": "962. Maximum Width Ramp"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 65,
+      "pattern": "Monotonic Stack",
+      "tag": "1475. Final Prices With a Special Discount in a Shop"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 65,
+      "pattern": "Monotonic Stack",
+      "tag": "1673. Find the Most Competitive Subsequence"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 66,
+      "pattern": "Expression Evaluation",
+      "tag": "150. Evaluate Reverse Polish Notation"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 66,
+      "pattern": "Expression Evaluation",
+      "tag": "224. Basic Calculator"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 66,
+      "pattern": "Expression Evaluation",
+      "tag": "227. Basic Calculator II"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 66,
+      "pattern": "Expression Evaluation",
+      "tag": "772. Basic Calculator III"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 67,
+      "pattern": "Simulation / Backtracking Helper",
+      "tag": "71. Simplify Path"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 67,
+      "pattern": "Simulation / Backtracking Helper",
+      "tag": "394. Decode String"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 67,
+      "pattern": "Simulation / Backtracking Helper",
+      "tag": "735. Asteroid Collision"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 68,
+      "pattern": "Min Stack Design",
+      "tag": "155. Min Stack"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 68,
+      "pattern": "Min Stack Design",
+      "tag": "895. Maximum Frequency Stack"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 68,
+      "pattern": "Min Stack Design",
+      "tag": "901. Online Stock Span"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 69,
+      "pattern": "Largest Rectangle in Histogram",
+      "tag": "84. Largest Rectangle in Histogram"
+    },
+    {
+      "section": "Stack Patterns",
+      "pattern_number": 69,
+      "pattern": "Largest Rectangle in Histogram",
+      "tag": "85. Maximal Rectangle"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 70,
+      "pattern": "Bitwise XOR - Finding Single/Missing Number",
+      "tag": "136. Single Number"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 70,
+      "pattern": "Bitwise XOR - Finding Single/Missing Number",
+      "tag": "137. Single Number II"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 70,
+      "pattern": "Bitwise XOR - Finding Single/Missing Number",
+      "tag": "268. Missing Number"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 70,
+      "pattern": "Bitwise XOR - Finding Single/Missing Number",
+      "tag": "389. Find the Difference"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 71,
+      "pattern": "Bitwise AND - Counting Set Bits (Hamming Weight)",
+      "tag": "191. Number of 1 Bits"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 71,
+      "pattern": "Bitwise AND - Counting Set Bits (Hamming Weight)",
+      "tag": "231. Power of Two"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 71,
+      "pattern": "Bitwise AND - Counting Set Bits (Hamming Weight)",
+      "tag": "477. Total Hamming Distance"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 72,
+      "pattern": "Bitwise DP - Counting Bits Optimization",
+      "tag": "338. Counting Bits"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 72,
+      "pattern": "Bitwise DP - Counting Bits Optimization",
+      "tag": "1494. Parallel Courses II"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 72,
+      "pattern": "Bitwise DP - Counting Bits Optimization",
+      "tag": "1442. Count Triplets That Can Form Two Arrays of Equal XOR"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 73,
+      "pattern": "Bitwise Operations - Power of Two/Four Check",
+      "tag": "231. Power of Two"
+    },
+    {
+      "section": "Bit Manipulation Patterns",
+      "pattern_number": 73,
+      "pattern": "Bitwise Operations - Power of Two/Four Check",
+      "tag": "342. Power of Four"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 74,
+      "pattern": "In-place Reversal",
+      "tag": "83. Remove Duplicates from Sorted List"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 74,
+      "pattern": "In-place Reversal",
+      "tag": "92. Reverse Linked List II"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 74,
+      "pattern": "In-place Reversal",
+      "tag": "206. Reverse Linked List"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 74,
+      "pattern": "In-place Reversal",
+      "tag": "25. Reverse Nodes in k-Group"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 74,
+      "pattern": "In-place Reversal",
+      "tag": "234. Palindrome Linked List"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 74,
+      "pattern": "In-place Reversal",
+      "tag": "82. Remove Duplicates from Sorted List II"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 75,
+      "pattern": "Merging Two Sorted Lists",
+      "tag": "21. Merge Two Sorted Lists, Merge k Sorted Lists"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 76,
+      "pattern": "Addition of Numbers",
+      "tag": "2. Add Two Numbers"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 76,
+      "pattern": "Addition of Numbers",
+      "tag": "369. Plus One Linked List"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 77,
+      "pattern": "Intersection Detection",
+      "tag": "160. Intersection of Two Linked Lists"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 77,
+      "pattern": "Intersection Detection",
+      "tag": "599. Minimum Index Sum of Two Lists"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 78,
+      "pattern": "Reordering / Partitioning",
+      "tag": "24. Swap Nodes in Pairs"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 78,
+      "pattern": "Reordering / Partitioning",
+      "tag": "61. Rotate List"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 78,
+      "pattern": "Reordering / Partitioning",
+      "tag": "86. Partition List"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 78,
+      "pattern": "Reordering / Partitioning",
+      "tag": "143. Reorder List"
+    },
+    {
+      "section": "Linked List Manipulation Patterns",
+      "pattern_number": 78,
+      "pattern": "Reordering / Partitioning",
+      "tag": "328. Odd Even Linked List"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 79,
+      "pattern": "In-place Rotation",
+      "tag": "48. Rotate Image"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 79,
+      "pattern": "In-place Rotation",
+      "tag": "189. Rotate Array"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 79,
+      "pattern": "In-place Rotation",
+      "tag": "867. Transpose Matrix"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 80,
+      "pattern": "Spiral Traversal",
+      "tag": "54. Spiral Matrix"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 80,
+      "pattern": "Spiral Traversal",
+      "tag": "59. Spiral Matrix II"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 80,
+      "pattern": "Spiral Traversal",
+      "tag": "885. Spiral Matrix III"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 80,
+      "pattern": "Spiral Traversal",
+      "tag": "2326. Spiral Matrix IV"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 81,
+      "pattern": "In-place Marking",
+      "tag": "73. Set Matrix Zeroes"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 81,
+      "pattern": "In-place Marking",
+      "tag": "289. Game of Life"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 81,
+      "pattern": "In-place Marking",
+      "tag": "498. Diagonal Traverse"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 82,
+      "pattern": "Prefix/Suffix Products",
+      "tag": "238. Product of Array Except Self"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 82,
+      "pattern": "Prefix/Suffix Products",
+      "tag": "845. Longest Mountain in Array"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 82,
+      "pattern": "Prefix/Suffix Products",
+      "tag": "2483. Minimum Penalty for a Shop"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 83,
+      "pattern": "Plus One",
+      "tag": "66. Plus One"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 83,
+      "pattern": "Plus One",
+      "tag": "43. Multiply Strings"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 83,
+      "pattern": "Plus One",
+      "tag": "989. Add to Array-Form of Integer"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 83,
+      "pattern": "Plus One",
+      "tag": "67. Add Binary"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 84,
+      "pattern": "In-place from End",
+      "tag": "88. Merge Sorted Array"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 84,
+      "pattern": "In-place from End",
+      "tag": "977. Squares of a Sorted Array"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 85,
+      "pattern": "Cyclic Sort",
+      "tag": "41. First Missing Positive"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 85,
+      "pattern": "Cyclic Sort",
+      "tag": "268. Missing Number"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 85,
+      "pattern": "Cyclic Sort",
+      "tag": "287. Find the Duplicate Number"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 85,
+      "pattern": "Cyclic Sort",
+      "tag": "442. Find All Duplicates in an Array"
+    },
+    {
+      "section": "Array/Matrix Manipulation Patterns",
+      "pattern_number": 85,
+      "pattern": "Cyclic Sort",
+      "tag": "448. Find All Numbers Disappeared in an Array"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 86,
+      "pattern": "Palindrome Check",
+      "tag": "9. Palindrome Number"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 86,
+      "pattern": "Palindrome Check",
+      "tag": "125. Valid Palindrome"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 86,
+      "pattern": "Palindrome Check",
+      "tag": "680. Valid Palindrome II"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 87,
+      "pattern": "Anagram Check",
+      "tag": "49. Group Anagrams"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 87,
+      "pattern": "Anagram Check",
+      "tag": "242. Valid Anagram"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 88,
+      "pattern": "Roman to Integer Conversion",
+      "tag": "13. Roman to Integer"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 88,
+      "pattern": "Roman to Integer Conversion",
+      "tag": "12. Integer to Roman"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 89,
+      "pattern": "String to Integer (atoi)",
+      "tag": "8. String to Integer (atoi)"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 89,
+      "pattern": "String to Integer (atoi)",
+      "tag": "65. Valid Number"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 90,
+      "pattern": "Manual Simulation",
+      "tag": "43. Multiply Strings"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 90,
+      "pattern": "Manual Simulation",
+      "tag": "415. Add Strings"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 90,
+      "pattern": "Manual Simulation",
+      "tag": "67. Add Binary"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 91,
+      "pattern": "String Matching - Naive / KMP / Rabin-Karp",
+      "tag": "28. Find the Index of the First Occurrence in a String"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 91,
+      "pattern": "String Matching - Naive / KMP / Rabin-Karp",
+      "tag": "214. Shortest Palindrome"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 91,
+      "pattern": "String Matching - Naive / KMP / Rabin-Karp",
+      "tag": "686. Repeated String Match"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 91,
+      "pattern": "String Matching - Naive / KMP / Rabin-Karp",
+      "tag": "796. Rotate String"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 91,
+      "pattern": "String Matching - Naive / KMP / Rabin-Karp",
+      "tag": "3008. Find Beautiful Indices in the Given Array II"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 92,
+      "pattern": "Repeated Substring Pattern Detection",
+      "tag": "459. Repeated Substring Pattern"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 92,
+      "pattern": "Repeated Substring Pattern Detection",
+      "tag": "28. Find the Index of the First Occurrence in a String"
+    },
+    {
+      "section": "String Manipulation Patterns",
+      "pattern_number": 92,
+      "pattern": "Repeated Substring Pattern Detection",
+      "tag": "686. Repeated String Match"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "146. LRU Cache"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "155. Min Stack"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "225. Implement Stack using Queues"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "232. Implement Queue using Stacks"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "251. Flatten 2D Vector"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "271. Encode and Decode Strings"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "295. Find Median from Data Stream"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "341. Flatten Nested List Iterator"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "346. Moving Average from Data Stream"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "353. Design Snake Game"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "359. Logger Rate Limiter"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "362. Design Hit Counter"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "379. Design Phone Directory"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "380. Insert Delete GetRandom O(1)"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "432. All O`one Data Structure"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "460. LFU Cache"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "604. Design Compressed String Iterator"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "622. Design Circular Queue"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "641. Design Circular Deque"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "642. Design Search Autocomplete System"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "706. Design HashMap"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "715. Range Module"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "900. RLE Iterator"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "981. Time Based Key-Value Store"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "1146. Snapshot Array"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "1348. Tweet Counts Per Frequency"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "1352. Product of the Last K Numbers"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "1381. Design a Stack With Increment Operation"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "1756. Design Most Recently Used Queue"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "2013. Detect Squares"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "2034. Stock Price Fluctuation"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "2296. Design a Text Editor"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 93,
+      "pattern": "Design (General/Specific)",
+      "tag": "2336. Smallest Number in Infinite Set"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 94,
+      "pattern": "Tries",
+      "tag": "208. Implement Trie (Prefix Tree)"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 94,
+      "pattern": "Tries",
+      "tag": "211. Design Add and Search Words Data Structure"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 94,
+      "pattern": "Tries",
+      "tag": "720. Longest Word in Dictionary"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 94,
+      "pattern": "Tries",
+      "tag": "648. Replace Words"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 94,
+      "pattern": "Tries",
+      "tag": "425. Word Squares"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 94,
+      "pattern": "Tries",
+      "tag": "642. Design Search Autocomplete System"
+    },
+    {
+      "section": "Design Patterns",
+      "pattern_number": 94,
+      "pattern": "Tries",
+      "tag": "745. Prefix and Suffix Search"
+    }
+  ]
+}
